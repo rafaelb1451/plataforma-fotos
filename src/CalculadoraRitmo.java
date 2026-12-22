@@ -1,7 +1,7 @@
 package src;
 import java.util.Scanner;
 
-public class CalculadorRitmo {
+public class CalculadoraRitmo {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
@@ -15,11 +15,13 @@ public class CalculadorRitmo {
         
         if(ritmo > 5.30) {
             System.out.println("Ritmo: " + ritmo + " min/km - Ritmo Lento");
-        } else if (ritmo >= 4.5 && ritmo < 5.30) {
+        } else if (ritmo >= 4.5 && ritmo <= 5.30) {
             System.out.println("Ritmo: " + ritmo + " min/km - Ritmo Moderado");
         } else {
             System.out.println("Ritmo: " + ritmo + " min/km - Ritmo Rápido");
         }
+
+        scanner.close();
     
     }
 
